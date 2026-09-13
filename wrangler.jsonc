@@ -1,0 +1,38 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "crevio-app-template",
+  "compatibility_date": "2026-04-08",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "main": "vinext/server/fetch-handler",
+  "cache": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "dist/client",
+    "not_found_handling": "none",
+    "binding": "ASSETS"
+  },
+  "images": {
+    "binding": "IMAGES"
+  },
+  "observability": {
+    "enabled": true,
+    "head_sampling_rate": 1
+  },
+  "d1_databases": [
+    {
+      "migrations_dir": "worker/migrations",
+      "binding": "DB",
+      "database_name": "site-7l4z6zyn0ganfkrv9pedwmar-4cfc58-db-production",
+      "database_id": "f4cdff58-6bfc-42b8-bdca-4af06f289bef"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "BUCKET",
+      "bucket_name": "site-7l4z6zyn0ganfkrv9pedwmar-4cfc58-bucket-production"
+    }
+  ]
+}
