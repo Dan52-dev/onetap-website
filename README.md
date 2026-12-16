@@ -36,4 +36,4 @@ bun run deploy               # deploy to Cloudflare Workers
 
 ---
 
-Built by [Daniil Zhivilov](https://github.com/ZhivilovDaniil). Need a site like this? Get in touch.
+Built by [Daniil Zhivilov](https://github.com/Dan52-dev). Need a site like this? Get in touch.
