@@ -1,96 +1,39 @@
-# Welcome to your Crevio site
+# 💳 OneTap — сайт компании
 
-## Your place on the internet
+**Официальный сайт OneTap: NFC-карточки для бизнеса в Павлодаре.** Клиент прикладывает телефон к карточке на стойке и сразу попадает на страницу отзывов компании в 2ГИС. Сайт рассказывает о продукте, показывает тарифы и собирает заявки.
 
-This is more than a storefront — it's your AI-powered business running on autopilot. Your products, your brand, your domain. Connected to your [Crevio](https://crevio.co) account, everything stays in sync automatically.
+![Next.js](https://img.shields.io/badge/Next.js_16-000?logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React_19-61DAFB?logo=react&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind_4-06B6D4?logo=tailwindcss&logoColor=white) ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?logo=cloudflare&logoColor=white)
 
-You create. Crevio runs the business.
+## Что внутри
 
-## How can I edit this site?
+- **Лендинг:** главный экран, как это работает, преимущества, тарифы, ответы на частые вопросы.
+- **Заявки и связь:** формы, WhatsApp, Instagram.
+- **SEO:** метаданные, Open Graph-картинка, sitemap и robots.
+- **Edge-хостинг:** Cloudflare Workers, база D1 и хранилище R2, страница открывается быстро из любой точки.
 
-There are several ways to make this site your own.
+## Стек
 
-**Use Crevio**
+Next.js 16 (App Router, RSC) на Vite через vinext, React 19, TypeScript, Tailwind CSS 4, shadcn/ui, Cloudflare Workers, Biome.
 
-The easiest way — manage your products, content, and settings right from your [Crevio dashboard](https://crevio.co/app/dashboard). Changes show up on your site automatically.
+## Запуск
 
-**Use your preferred IDE**
+Нужен [Bun](https://bun.sh).
 
-If you want full control, clone this repo and work locally. The only requirement is having Bun installed — [install Bun](https://bun.sh/docs/installation).
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
+```bash
 bun install
-
-# Step 4: Add your API key to .env.local
-# CREVIO_API_KEY=your_api_key_here
-
-# Step 5: Start the development server with auto-reloading and an instant preview.
-bun run dev
+cp .env.example .env.local   # заполнить переменные
+bun run dev                  # локальная разработка
+bun run deploy               # деплой на Cloudflare Workers
 ```
 
-**Edit a file directly in GitHub**
+| Команда | Что делает |
+|---|---|
+| `bun run dev` | Сервер разработки |
+| `bun run build` | Продакшн-сборка |
+| `bun run typecheck` | Проверка типов |
+| `bun run check` | Линтер и форматирование (Biome) |
+| `bun run test` | Тесты |
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+---
 
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used?
-
-This project is built with:
-
-- [Next.js 16](https://nextjs.org/) (via [vinext](https://www.npmjs.com/package/vinext)) — App Router, RSC, and SSR on Vite
-- [React 19](https://react.dev/) — UI components
-- [@crevio/sdk](https://www.npmjs.com/package/@crevio/sdk) — data fetching from your Crevio account
-- [Shadcn/UI](https://ui.shadcn.com/) — accessible component primitives
-- [TailwindCSS 4](https://tailwindcss.com/) — styling and theming via CSS variables (oklch)
-- [Cloudflare Workers](https://workers.cloudflare.com/) — edge deployment
-- TypeScript — type safety throughout
-
-## How can I deploy this project?
-
-One command puts your site live on the edge — fast everywhere, scales to zero.
-
-```sh
-bun run deploy
-```
-
-This deploys to [Cloudflare Workers](https://workers.cloudflare.com/). No servers to manage, no infrastructure to worry about.
-
-## Can I connect a custom domain?
-
-Yes! Your Crevio site should live on your own domain.
-
-To connect a domain, head to your Cloudflare dashboard → Workers & Pages → your project → Settings → Domains. Add your custom domain and follow the DNS setup instructions.
-
-Once connected, your site is available at `yourdomain.com` — fully yours, fully branded.
-
-Read more here: [Cloudflare Custom Domains](https://developers.cloudflare.com/workers/configuration/routing/custom-domains/)
-
-## All commands
-
-| Command | Description |
-|---------|-------------|
-| `bun run dev` | Start development server (vinext) |
-| `bun run build` | Production build |
-| `bun run start` | Run the production build locally |
-| `bun run deploy` | Build and deploy to Cloudflare Workers |
-| `bun run typecheck` | Generate Cloudflare types and run TypeScript checks |
-| `bun run check` | Run Biome (lint + format, auto-fix) |
-| `bun run test` | Run the test suite |
+Разработка: [Даниил Живилов](https://github.com/ZhivilovDaniil). Нужен похожий сайт? Напишите.
